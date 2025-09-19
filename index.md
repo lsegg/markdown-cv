@@ -3,7 +3,7 @@ layout: cv
 title: Lucia Victoria Seggiaro
 ---
 
-# Isaac Newton
+# Lucia Victoria Seggiaro
 
 Full-stack web developer with 4 years of experience in building and maintaining scalable web applications using modern technologies such as React,
 Node.js, PostgreSQL, and AWS. Proficient in designing cloud-based architectures and developing RESTful APIs with a focus on performance
