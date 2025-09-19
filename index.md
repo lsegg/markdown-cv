@@ -1,91 +1,50 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Lucia Victoria Seggiaro
 ---
+
 # Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+Full-stack web developer with 4 years of experience in building and maintaining scalable web applications using modern technologies such as React,
+Node.js, PostgreSQL, and AWS. Proficient in designing cloud-based architectures and developing RESTful APIs with a focus on performance
+optimization, scalability, and user experience. Demonstrated ability to balance frontend design and backend functionality, with a creative
+background in architecture and illustration, ensuring both aesthetic appeal and functional performance in my work.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="luciaseggiaro@gmail.com">luciaseggiaro@gmail.com</a>
+| <a href="https://lsegg.github.io/">My Portfolio</a>
 </div>
-
 
 ## Currently
 
-Standing on the shoulders of giants
+Working on ScraperAPI
 
-### Specialized in
+### Skills
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
+• Frontend: React, Redux, Redux-Saga, JavaScript, Typescript, Sass, Figma.
+• Backend: Typescript, Node.js, npm, AWS (Lambda, RDS, API Gateway, Cloudwatch,Step Functions, etc), PostgreSQL, Redis, Docker, OpenAPI.
+• QA/Testing: Postman, Jest, SonarQube.
+• DevOps/Tools: Git, Docker, GitLab CI.
+• Skills: team leading (experienced with small teams), fluent communication with team members and Project Managers, creation of user stories,
+interviews with potential candidates, onboarding trainees and new engineers.
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+AI, videogames, books, illustration.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`2020-2021`
+**Full Stack Developer Course | Acamica | 2021 | Web Development**
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- The curricula includes everything from the fundamentals of programming to the launch of complete web applications and solving problems by applying
+  industry best practices.
 
-- Sizar
+`2014-2020`
+**Bachelor of Architecture | Universidad Nacional de Rosario**
 
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
+- Transitioned to focus on Web Development and Illustration full-time after completing the majority of the program.
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
-
-
+Last updated: September 2025 -->
